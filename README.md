@@ -22,7 +22,7 @@
    📚 O que estou estudando:
     <ul>
       <li>🐍 <b>Python: </b>lógica de programação, sintaxe.</li>
-      <li>🌐 <b>HTML:</b> Estruturação de páginas web.</li>
+      <li>🌐 <b>HTML & CSS:</b> Estruturação de páginas web.</li>
       <li>💻 <b>C:</b> Fundamentos de computação.</li>
     </ul>
   </blockquote>
